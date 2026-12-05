@@ -34,9 +34,9 @@ Based in Finland, with a particular interest in software engineering and applied
 
 ## Education
 
-**University of Eastern Finland**
+**University of Eastern Finland** xlink:href="/themes/custom/uef/dist/icons.svg?20261205#LOGO_nelio"
 
-Bachelor's Degree in Information Technology  
+*Bachelor's Degree in Information Technology*
 Field of study: Computer Science | 2023–2026
 
 **Bachelor's Thesis:**  
