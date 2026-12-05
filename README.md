@@ -32,15 +32,27 @@ Based in Finland, with a particular interest in software engineering and applied
 
 ---
 
+
 ## Education
 
-**University of Eastern Finland** xlink:href="/themes/custom/uef/dist/icons.svg?20261205#LOGO_nelio"
-
-*Bachelor's Degree in Information Technology*
-Field of study: Computer Science | 2023–2026
-
-**Bachelor's Thesis:**  
-Application of AI in the Design and Implementation of Educational Escape Rooms.
+<table>
+  <tr>
+    <td width="100" align="center" valign="top">
+      <a href="https://www.uef.fi/en">
+        <img src="./assets/uef-logo.png" width="85" alt="University of Eastern Finland">
+      </a>
+    </td>
+    <td>
+      <strong>University of Eastern Finland</strong><br>
+      Bachelor's Degree in Information Technology<br>
+      Computer Science<br>
+      2023–2026 | Finland
+      <br><br>
+      <strong>Bachelor's Thesis:</strong><br>
+      Application of AI in the Design and Implementation of Educational Escape Rooms.
+    </td>
+  </tr>
+</table>
 
 ---
 
