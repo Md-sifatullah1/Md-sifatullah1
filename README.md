@@ -15,19 +15,15 @@ Based in Finland, with a particular interest in software engineering and applied
 
 ## Technical Skills
 
-**Programming Languages**
 
 [![Languages](https://skillicons.dev/icons?i=python,java,js,ts)](https://skillicons.dev)
 
-**Frameworks**
 
 [![Frameworks](https://skillicons.dev/icons?i=react,angular,nextjs,fastapi,spring)](https://skillicons.dev)
 
-**AI & Machine Learning**
 
 [![AI](https://skillicons.dev/icons?i=opencv,sklearn)](https://skillicons.dev)
 
-**Databases & Development Tools**
 
 [![Tools](https://skillicons.dev/icons?i=postgres,prisma,git,github,githubactions,linux)](https://skillicons.dev)
 
