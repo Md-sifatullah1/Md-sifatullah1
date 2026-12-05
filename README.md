@@ -39,7 +39,7 @@ Based in Finland, with a particular interest in software engineering and applied
   <tr>
     <td width="100" align="center" valign="top">
       <a href="https://www.uef.fi/en">
-        <img src="./assets" width="50" alt="University of Eastern Finland">
+        <img src="./assets/uef-logo.png" width="50" alt="University of Eastern Finland">
       </a>
     </td>
     <td>
