@@ -38,7 +38,7 @@ Based in Finland, with a particular interest in software engineering and applied
 <table>
   <tr>
     <td width="100" align="center" valign="top">
-        <img src="./assets/uef-logo.png" width="50" alt="University of Eastern Finland">
+        <img src="https://raw.githubusercontent.com/Md-sifatullah1/Md-sifatullah1/main/assets/uef-logo.png" width="85" alt="UEF">
     </td>
     <td>
       <strong>University of Eastern Finland</strong><br>
